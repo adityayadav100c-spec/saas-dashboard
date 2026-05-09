@@ -1,16 +1,65 @@
-# React + Vite
+# SaaSFrame - High-Density SaaS Design Discovery Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**SaaSFrame** is a premium, minimalist gallery designed for founders and designers to explore high-fidelity SaaS interface patterns. Built with a focus on extreme information density and visual clarity, it provides a curated discovery experience through a Pinterest-style vertical grid.
 
-Currently, two official plugins are available:
+![SaaSFrame Preview](https://saas-dashboard-one-navy.vercel.app/preview.png) *(Note: Add your actual screenshot here after pushing)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Key Features
 
-## React Compiler
+- **Pinterest-Style Vertical Masonry**: Optimized 3:4.5 aspect ratio cards for detailed full-page SaaS previews.
+- **Extreme Information Density**: Custom global scaling ensures a professional "wide-angle" view at 100% native zoom (mimicking a 67% zoom experience).
+- **45+ Unique Design Entries**: A diverse library across 11+ categories including Pricing, Blogs, Academy, Use Cases, Careers, and more.
+- **Zero-Repetition Engine**: Dynamic ID-based CSS filtering ensures every non-premium asset has a unique color profile, saturation, and brightness.
+- **Premium Collections**: Integrated high-fidelity screenshots for specific industry leaders like Profound (Careers, Pricing, Features, etc.).
+- **Ultra-Minimalist UI**: A distraction-free, centered layout with smooth horizontal-scrolling category navigation.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Framework**: [React](https://reactjs.org/) + [Vite](https://vitejs.dev/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Styling**: Vanilla CSS (Tailored for high-density responsiveness)
+- **Deployment**: [Vercel](https://vercel.com/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+
+```text
+src/
+├── data/
+│   └── dashboards.js   # 45+ unique SaaS design entries
+├── App.jsx             # Core logic & category filtering
+├── App.css             # High-density scaling & Grid layout
+└── main.jsx            # Entry point
+public/
+└── assets/             # High-fidelity screenshots & brand icons
+```
+
+## ⚙️ Getting Started
+
+### Prerequisites
+- Node.js (v18+)
+- npm or yarn
+
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/saas-dashboard.git
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Run development server:
+   ```bash
+   npm run dev
+   ```
+
+## 🌐 Deployment
+The project is optimized for Vercel. To deploy:
+```bash
+npm install -g vercel
+vercel --prod
+```
+
+---
+Built with ❤️ for the SaaS Design Community.
